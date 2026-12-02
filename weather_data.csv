@@ -1,0 +1,11 @@
+City,Temperature (C),Temperature (F),Humidity (%),Wind Speed (m/s),Wind Speed (mph)
+Rio de Janeiro,33.3,91.9,57.0,1.85,4.1
+Mumbai,24.2,75.6,66.0,1.08,2.4
+Sydney,22.9,73.2,62.0,1.8,4.0
+Cape Town,17.5,63.5,64.0,4.67,10.4
+Tokyo,10.2,50.4,88.0,0.45,1.0
+London,10.0,50.0,92.0,5.2,11.6
+New York,9.2,48.6,52.0,1.9,4.3
+Paris,8.6,47.5,91.0,2.69,6.0
+Berlin,4.9,40.8,73.0,2.64,5.9
+Moscow,-3.9,25.0,91.0,1.0,2.2
